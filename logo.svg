@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 90" width="420" height="90">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#1e88e5" stop-opacity="0"/>
+      <stop offset="15%"  stop-color="#1e88e5" stop-opacity="1"/>
+      <stop offset="85%"  stop-color="#1e88e5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#1e88e5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="420" height="90" rx="12" fill="#0d1117"/>
+  <rect width="420" height="90" rx="12" fill="none" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Document — flat, minimal, no internal lines -->
+  <path d="M 22 10 L 56 10 L 72 26 L 72 80 L 22 80 Z" fill="#1b5e20"/>
+  <path d="M 56 10 L 72 26 L 56 26 Z"                  fill="#0d1117"/>
+
+  <!-- Scan beam — bleeds slightly past document edges -->
+  <rect x="18" y="41" width="58" height="8" rx="0" fill="url(#beam)"/>
+  <!-- thin highlight on top edge of beam -->
+  <rect x="18" y="41" width="58" height="1.5"       fill="#64b5f6" opacity="0.6"/>
+
+  <!-- Wordmark -->
+  <text x="92" y="52"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="32" letter-spacing="-0.5">
+    <tspan font-weight="300" fill="#e6edf3">paperless</tspan><tspan font-weight="700" fill="#42a5f5">Ingest</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="94" y="70"
+        font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif"
+        font-size="10" letter-spacing="2.5" fill="#484f58">SCAN  ·  INDEX  ·  NOTIFY</text>
+</svg>
